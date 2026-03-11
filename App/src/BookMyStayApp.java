@@ -20,7 +20,7 @@
  * The goal is to establish a clear and predictable
  * application startup point.
  *
- * @author ameya131
+ * @author Coder-015
  * @version 1.0
  */
 public class BookMyStayApp {
